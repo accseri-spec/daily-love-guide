@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Source for og.jpg (1200×630). Rendered to an image; not served as a page. -->
+<style>
+  @page{margin:0}
+  html,body{margin:0;padding:0}
+  body{
+    width:1200px;height:630px;overflow:hidden;
+    background:
+      radial-gradient(120% 140% at 8% 0%, #f7e6da 0%, rgba(247,230,218,0) 55%),
+      linear-gradient(155deg,#fdf8f1 0%,#f6efe4 60%,#e9eee4 100%);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    color:#23201c;
+    display:flex;flex-direction:column;justify-content:space-between;
+    padding:64px 72px;box-sizing:border-box;
+  }
+  .top{display:flex;align-items:center;gap:16px}
+  .mark{width:56px;height:56px;border-radius:16px;background:#b4553a;display:grid;place-items:center}
+  .brand b{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:30px;display:block;line-height:1.1}
+  .brand span{font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:#8c8377}
+  h1{
+    font-family:"Iowan Old Style",Palatino,Georgia,serif;
+    font-size:66px;line-height:1.1;letter-spacing:-1.2px;margin:0;font-weight:700;max-width:900px;
+  }
+  h1 em{color:#b4553a;font-style:normal}
+  .bottom{display:flex;align-items:center;justify-content:space-between}
+  .wave{display:flex;align-items:center;gap:6px;height:60px}
+  .wave i{display:block;width:5px;border-radius:5px;background:#b4553a;opacity:.55}
+  .kicker{font-size:16px;letter-spacing:.18em;text-transform:uppercase;color:#4f6b52;font-weight:700}
+</style>
+</head>
+<body>
+  <div class="top">
+    <span class="mark">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fdf9f4" stroke-width="2" stroke-linecap="round">
+        <path d="M4 14c2 0 2.6-6 5-6s3 8 5.4 8 2.6-5 5.6-5"/>
+      </svg>
+    </span>
+    <span class="brand">
+      <b>Daily Love</b>
+      <span>Healthy thoughts and habits</span>
+    </span>
+  </div>
+
+  <h1>Why <em>12 Minutes</em> of Quiet Sound Is Becoming a Daily Mental Reset</h1>
+
+  <div class="bottom">
+    <div class="wave" id="wave"></div>
+    <p class="kicker">Mindful living</p>
+  </div>
+<script>
+  var hs=[14,28,42,24,52,34,60,30,46,20,38,56,32,48,22,36,50,26,40,18];
+  var host=document.getElementById('wave');
+  hs.forEach(function(h){var b=document.createElement('i');b.style.height=h+'px';host.appendChild(b);});
+</script>
+</body>
+</html>
