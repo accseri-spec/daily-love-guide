@@ -113,6 +113,16 @@
   }
   .dot{width:4px;height:4px;border-radius:50%;background:var(--line)}
 
+  /* ---------- top disclosure ---------- */
+  .topnote{
+    margin:0 0 6px;font-size:12.8px;line-height:1.55;color:var(--ink-soft);
+    background:var(--paper-2);border:1px solid var(--line);border-radius:10px;
+    padding:10px 13px;
+  }
+  .topnote strong{color:var(--ink)}
+  .topnote a{color:var(--ink-soft);text-underline-offset:2px}
+  .topnote .links{display:block;margin-top:2px;color:var(--ink-faint)}
+
   /* decorative sound-wave band */
   .wave{
     margin:30px 0 8px;
@@ -311,6 +321,11 @@
       <span>Updated December 2026</span>
     </div>
 
+    <p class="topnote" id="disclosure-top">
+      <strong>Disclosure:</strong> Daily Love may earn a commission if you buy through links on this page — at no extra cost to you.
+      <span class="links"><a href="#privacy">Privacy Policy</a> · <a href="#terms">Terms</a> · <a href="#contact">Contact</a></span>
+    </p>
+
     <div class="wave" aria-hidden="true" id="wave"></div>
   </section>
 
@@ -442,7 +457,7 @@
 
     <p>A small page from our community, for anyone looking for a quieter twelve minutes in their day.</p>
 
-    <h4>Affiliate disclosure</h4>
+    <h4 id="disclosure">Affiliate disclosure</h4>
     <p>
       Daily Love takes part in affiliate programs. If you buy a product through a link on this page, we may receive a commission at no extra cost to you. This does not change what we write about or how we write about it. We only link to products that fit the kind of everyday habit this page describes.
     </p>
@@ -452,14 +467,20 @@
       This page is general lifestyle reading, not medical or psychological advice. It is not intended to diagnose, treat, cure, or prevent any condition. If you have a health concern, or you are considering a change to how you manage your health, talk with a qualified professional who knows your situation.
     </p>
 
-    <h4>Privacy</h4>
+    <h4 id="privacy">Privacy</h4>
     <p>
       This page does not ask for your name, email, or any personal details, and we do not store any. The checklist above is saved only in your own browser so your ticks are still there if you refresh, and it never leaves your device. Nothing on this page sets an advertising cookie of ours. When you follow the button to the seller’s site, that site has its own privacy policy and terms, which you should read before buying.
     </p>
 
-    <h4>Terms</h4>
+    <h4 id="terms">Terms</h4>
     <p>
       Prices, product details, and guarantees are set and fulfilled by the seller, not by Daily Love, and can change without notice. Always check the current terms on the seller’s page before you buy. Availability of any guarantee or refund is between you and the seller.
+    </p>
+
+    <h4 id="contact">Contact</h4>
+    <p>
+      Questions or corrections about this page? Email Daily Love at
+      <a href="mailto:stylemaco@gmail.com">stylemaco@gmail.com</a>.
     </p>
 
     <div class="rule"></div>
